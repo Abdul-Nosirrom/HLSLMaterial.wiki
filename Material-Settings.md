@@ -13,6 +13,16 @@ All material settings are specified with the following syntax:
 #define Domain PostProcess
 #define Domain UI
 ```
+## Blendmodes
+```hlsl
+#define BlendMode Opaque
+#define BlendMode Mask
+#define BlendMode Translucent
+#define BlendMode Additive
+#define BlendMode Modulate
+#define BlendMode Premultiplied // AlphaComposite
+#define BlendMode AlphaHoldout
+```
 
 ## Surface Domain
 ### TwoSided
@@ -34,17 +44,6 @@ All material settings are specified with the following syntax:
 #define ShadingModel SingleLayerWater
 #define ShadingModel ThinTranslucent
 #define ShadingModel LightSmuggler
-```
-
-### Blendmodes
-```hlsl
-#define BlendMode Opaque
-#define BlendMode Mask
-#define BlendMode Translucent
-#define BlendMode Additive
-#define BlendMode Modulate
-#define BlendMode Premultiplied // AlphaComposite
-#define BlendMode AlphaHoldout
 ```
 
 ### DecalResponse
