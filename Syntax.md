@@ -20,6 +20,7 @@ For all MPCs set in the HLSLShader asset, it's parameters can be accessed as fol
 `
 [ParameterCollection(ParamName)]
 float ScalarParamCollection;
+
 [ParameterCollection(ParamName)]
 float4 VectorParamCollection;
 `
