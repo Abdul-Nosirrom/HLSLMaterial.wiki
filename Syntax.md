@@ -11,6 +11,7 @@ Dynamic Material Parameters for particle systems can be setup as follows:
 [Particles(Index, (RedChannelName, GreenChannelName, BlueChannelName, AlphaChannelName))]
 float4 ParticleParameters;
 `
+
 * **Index**: Specifices the parameter index
 * **ChannelNames**: Optionally specify the names of some or all the channels
 
@@ -20,7 +21,8 @@ For all MPCs set in the HLSLShader asset, it's parameters can be accessed as fol
 `
 [ParameterCollection(ParamName)]
 float ScalarParamCollection;
-
+`
+`
 [ParameterCollection(ParamName)]
 float4 VectorParamCollection;
 `
