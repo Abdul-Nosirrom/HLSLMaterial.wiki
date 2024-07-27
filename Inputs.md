@@ -59,3 +59,6 @@ float4 VectorParamCollection;
 * **ParamName**: Name of a parameter that exists on one of the MPCs specified in the HLSLShader asset
 
 This will create a CollectionsParameter expression in the material graph, then based on the ParamName metatag, it'll search all MPCs in the HLSLShader asset to find one which contains the given parameter.
+
+## Custom Bools
+Some boolean values, based on name, are automatically set to be a specific flag. For example bShadowPass.
