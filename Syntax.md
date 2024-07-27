@@ -4,7 +4,7 @@
 
 ## Unique Parameters
 ### PARAMETER COLLECTIONS
-`
+`cpp
 [ParameterCollection(ParamName)]
 float ScalarParamCollection;
 [ParameterCollection(ParamName)]
