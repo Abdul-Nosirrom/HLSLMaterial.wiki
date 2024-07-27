@@ -13,7 +13,13 @@ All material settings are specified with the following syntax:
 #define Domain PostProcess
 #define Domain UI
 ```
-## Shading Model
+
+## Surface Domain
+### TwoSided
+```hlsl
+#define StencilTest True/False/1/0
+```
+### Shading Model
 ```hlsl
 #define ShadingModel Unlit
 #define ShadingModel DefaultLit
@@ -30,7 +36,7 @@ All material settings are specified with the following syntax:
 #define ShadingModel LightSmuggler
 ```
 
-## Blendmodes
+### Blendmodes
 ```hlsl
 #define BlendMode Opaque
 #define BlendMode Mask
@@ -41,7 +47,7 @@ All material settings are specified with the following syntax:
 #define BlendMode AlphaHoldout
 ```
 
-## DecalResponse
+### DecalResponse
 ```hlsl
 #define DecalResponse None
 #define DecalResponse Color_Normal_Roughness
@@ -53,7 +59,8 @@ All material settings are specified with the following syntax:
 #define DecalResponse Roughness
 ```
 
-## DecalBlendMode
+## Decal Domain
+### DecalBlendMode
 ```hlsl
 #define DecalBlendMode Translucent
 #define DecalBlendMode Stain
@@ -68,7 +75,8 @@ All material settings are specified with the following syntax:
 #define DecalBlendMode DBuffer_Roughness
 ```
 
-## BlendableLocation
+## Post Process Domain
+### BlendableLocation
 ```hlsl
 #define BlendableLocation Before_Translucency
 #define BlendableLocation Before_Tonemapping
@@ -79,27 +87,27 @@ All material settings are specified with the following syntax:
 #define BlendableLocation After_Tonemapping
 ```
 
-## OutputAlpha
+### OutputAlpha
 ```hlsl
 #define OutputAlpha True/False/1/0
 ```
 
-## BlendablePriority
+### BlendablePriority
 ```hlsl
 #define BlendablePriority scalar_integer
 ```
 
-## IsBlendable
+### IsBlendable
 ```hlsl
 #define IsBlendable True/False/1/0
 ```
 
-## StencilTest
+### StencilTest
 ```hlsl
 #define StencilTest True/False/1/0
 ```
 
-## StencilCompare
+### StencilCompare
 ```hlsl
 #define StencilCompare Less
 #define StencilCompare Less_Equal
@@ -109,9 +117,4 @@ All material settings are specified with the following syntax:
 #define StencilCompare Not_Equal
 #define StencilCompare Never
 #define StencilCompare Always
-```
-
-## TwoSided
-```hlsl
-#define StencilTest True/False/1/0
 ```
